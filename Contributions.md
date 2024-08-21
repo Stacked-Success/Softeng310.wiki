@@ -3,4 +3,4 @@ quaidsage - Wrote game logic, styling of game board, and set up first prototype 
 asun555 - Maintained documentation, drew tetromino sprites, and created game home screen <br>
 mche791 - Styling of game board <br>
 MaahirN - Writing of test suite <br>
-joelkendall - Logic of gamespeed based on level <br>
+joelkendall - Logic of gamespeed based on level. Creation of end screen animation <br>
