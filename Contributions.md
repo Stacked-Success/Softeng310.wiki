@@ -13,7 +13,7 @@ A2:
 
 | Name           | Contribution Details                                 |
 | -------------- | ---------------------------------------------------- |
-| Andrew Shin    | - Approved issues #<br>- placeholde.<br>- |
+| Andrew Shin    | - Created new Documentation issue #85 #<br>- Created new Feature request issue #86- |
 | Sarah Rabah    | - Approved issues #<br>- placeholde.<br>- |
 | Shubh Bhargava | - Approved issues #<br>- placeholde.<br>- |
 | Sahan De Silva | - Approved issues #<br>- placeholde.<br>- |
