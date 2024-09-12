@@ -2,6 +2,7 @@ Welcome to the Softeng310 wiki!
 
 Students: <br>
 A1:
+
 [Max Chen (mche791)](https://github.com/mche791) <br>
 [Joel Kendall (jken223)](https://github.com/joelkendall) <br>
 [Maahir Nafis (mnaf02)](https://github.com/MaahirN) <br>
@@ -10,6 +11,7 @@ A1:
 [Allan Xu (axu732)](https://github.com/axu732) <br>
 
 A2:
+
 Andrew Shin | shyke0611
 -- | --
 Sarah Rabah | srab017
