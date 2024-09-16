@@ -9,8 +9,6 @@ joelkendall - Logic of gamespeed based on level. Creation of end screen animatio
 
 A2:
 
-# Contributions
-
 | Name           | Contribution Details                                 |
 | -------------- | ---------------------------------------------------- |
 | Andrew Shin    | - Created new Documentation issue #85<br>- Created new Feature request issue #86<br>- Approved Issues #81,#87 |
