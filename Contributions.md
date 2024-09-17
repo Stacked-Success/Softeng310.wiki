@@ -11,7 +11,7 @@ A2:
 
 | Name           | Contribution Details                                 |
 | -------------- | ---------------------------------------------------- |
-| Andrew Shin    | - Created new Documentation issue #85<br>- Created new Feature request issue #86<br>- Approved Issues #81,#87,#89,#90,#91 |
+| Andrew Shin    | - Created new Documentation issue #85<br>- Created new Feature request issue #86<br>- Created new Big fix issue #92<br>- Approved Issues #81,#87,#89,#90,#91 |
 | Sarah Rabah    | - Approved issues #<br>- placeholde.<br>- |
 | Shubh Bhargava | - Approved issues #<br>- placeholde.<br>- |
 | Sahan De Silva | - Approved issues #<br>- placeholde.<br>- |
