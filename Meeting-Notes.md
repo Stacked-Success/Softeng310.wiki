@@ -10,3 +10,11 @@ Make sure to merge and squash. <br>
   - Finalise the assigned project tasks and start working on project
 - **Minutes**:
   - 8pm - 8:30pm
+
+## Remote Discord meeting on Wednesday 25/09/2024
+- **Attendees**: Andrew Shin, Sarah Rabah, Sahan De Silva, Shubh Bhargava, Joshua Manners
+- **Agenda**:
+  - Check up on what everyone is up to.
+  - Check if everyone is on track.
+- **Minutes**:
+  - 7pm - 7:35pm
