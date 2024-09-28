@@ -11,7 +11,7 @@ A2:
 
 | Name           | Contribution Details                                 |
 | -------------- | ---------------------------------------------------- |
-| Andrew Shin    | - Created new Documentation issue #85<br>- Created new Feature request issue #86, #100, #96<br>- Created new Big fix issue #92<br>- Approved Issues #81, #87, #89, #90, #91<br>- Finished bug fix compatibility Section #92 with #93.<br>- Finished Documentation (readme and issue templates) #85 with #94.<br>- Finished Sound Management feature #77 with #98.<br>- Finished Refactoring #96 with #97.|
+| Andrew Shin    | - Created new Documentation issue #85<br>- Created new Feature request issue #86, #100, #96<br>- Created new Big fix issue #92<br>- Approved Issues #81, #87, #89, #90, #91<br>- Finished bug fix compatibility Section #92 with #93.<br>- Finished Documentation (readme and issue templates) #85 with #94.<br>- Finished Sound Management feature #77 with #98.<br>- Finished Refactoring #96 with #97.<br>- Wrote Unit Tests for Sound Management #100 with #101.|
 | Sarah Rabah    | - Approved issues #<br>- placeholde.<br>- |
 | Shubh Bhargava | - Approved issues #<br>- placeholde.<br>- |
 | Sahan De Silva | - Approved issues #<br>- placeholde.<br>- |
