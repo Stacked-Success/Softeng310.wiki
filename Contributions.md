@@ -11,8 +11,8 @@ A2:
 
 | Name           | Contribution Details                                 |
 | -------------- | ---------------------------------------------------- |
-| Andrew Shin    | - Created new Documentation issue #85<br>- Created new Feature request issue #86, #100, #96<br>- Created new Big fix issue #92, #104<br>- Approved Issues #81, #87, #89, #90, #91.<br>- Finished bug fix compatibility Section #92 with #93.<br>- Finished bug fix for version link #104 with #105.<br>- Finished bug fix for skin persistence #109 with #110.<br>- Finished Documentation (readme and issue templates) #85 with #94.<br>- Finished Sound Management feature #77 with #98.<br>- Finished Refactoring #96 with #97.<br>- Wrote Unit Tests for Sound Management #100 with #101.<br>- Finished Skin point system feature #86 with #108.|
-| Sarah Rabah    | - Approved issues #102 <br>- Implemented Marathon Mode related to issue #99 <br>- |
+| Andrew Shin    | - Created new Documentation issue #85<br>- Created new Feature request issue #86, #100, #96, #117<br>- Created new Big fix issue #92, #104, #109<br>- Approved Issues #81, #87, #89, #90, #91, #102, #107, #118,  .<br>- Finished bug fix compatibility Section #92 with #93.<br>- Finished bug fix for version link #104 with #105.<br>- Finished bug fix for skin persistence #109 with #110.<br>- Finished Documentation (readme and issue templates) #85 with #94.<br>- Finished Sound Management feature #77 with #98.<br>- Finished Refactoring #96 with #97.<br>- Wrote Unit Tests for Sound Management #100 with #101.<br>- Finished Skin point system feature #86 with #108.<br>- Reviewed pull requests #114.|
+| Sarah Rabah    | - Approved issues #102 <br>- Implemented Marathon Mode related to issue #99. <br>- |
 | Shubh Bhargava | - Approved issues #<br>- placeholde.<br>- |
 | Sahan De Silva | - Approved issues #<br>- placeholde.<br>- |
 | Joshua Manners | - Approved issues #<br>- placeholde.<br>- |
