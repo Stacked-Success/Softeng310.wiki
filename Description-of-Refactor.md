@@ -17,6 +17,10 @@ This made it easier to add new themes and ensured consistency across the applica
 <img width="899" alt="image" src="https://github.com/user-attachments/assets/f70dc831-0c91-4dea-b1e2-19efe0a56e06">
 <img width="878" alt="image" src="https://github.com/user-attachments/assets/e417614c-0136-4c19-bdea-55d45569ab36">
 
+<img width="843" alt="image" src="https://github.com/user-attachments/assets/9c79156d-2926-4dc6-bb20-cb219a833caf">
+<img width="775" alt="image" src="https://github.com/user-attachments/assets/41bc0d7a-bb38-4d35-bccb-125ea4986219">
+
+
 
 
 #### (Word count: 294 excluding headers)
