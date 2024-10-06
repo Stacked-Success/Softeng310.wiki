@@ -13,6 +13,6 @@ The refactor made adding new themes or images simpler. For example, in A2, we im
 
 This made it easier to add new themes and ensured consistency across the application. Additionally, if the directory structure changed or new images were added, updates could be made solely in the TetriminoImageManager, without further changes elsewhere. This modularity also made testing more efficient, improving overall system robustness.
 
-(Word count: 318 including headers)
+#### (Word count: 318 including headers)
 
 
